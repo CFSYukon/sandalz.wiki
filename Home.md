@@ -12,7 +12,10 @@ What started as a thought for a work-order management program quickly turned int
 Every organization has their style guide. This makes sure all developers share conventions and development operates smoothly. Discussion on CFSY Style Guides go here. Different languages may have different conventions. In the case of conflicting style guides, refer to the guide of the top-most framework you are using (i.e. a conflict between the Ruby on Rails style guide and the HTML5 style guide is resolved by referring to the Ruby on Rails style guide.)
 
 [**Ruby Style Guide**](https://docs.google.com/document/d/1iNP7cxZZx0jYrt-zaOXk5cp9fq5oT1wT11FcSLdtsIU/)
+
 Maintained by Joseph Hays
 
+
 **Python Style Guide**
+
 Maintained by Lane Collins
