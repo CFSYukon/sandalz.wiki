@@ -1,0 +1,1 @@
+**Contribute to Sandalz!** Submitting a pull request (and having it accepted) will give you contributor benefits, like access to the main development chat on our Ryver. (More)
